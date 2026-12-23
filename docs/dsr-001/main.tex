@@ -1,34 +1,43 @@
+% SPDX-FileCopyrightText: 2026 Carlos Madrid
+%
+% SPDX-License-Identifier: CC-BY-SA-4.0
+
 \documentclass{article}
 
-\usepackage{cstyle}
+\usepackage[spanish]{babel}
+\usepackage[yyyymmdd]{datetime}
+\usepackage{cxrev}
+\usepackage{hyperref}
 
-\title{Espsecificaciones para las mejoras de DSR}
+\renewcommand{\dateseparator}{-}
+
+% Metadatos
+
+\title{Especificaciones para las mejoras de DSR}
 \author{
         Carlos Madrid Espinosa \\
         \href{mailto:carlosmadrid@uma.es}{carlosmadrid@uma.es}
 }
+\date{\today}
+
+\revision{v0.1}{Version inicial.}{2026-10-15}
+\revision{v1.0}{Segunda Iteración.}{\today}
 
 \begin{document}
 
 \maketitle
 
-\section*{Versiones}\label{sec:ver}
+\begin{abstract}
+Se recogen las especificaciones para Diseño de un modelo de representación del
+conocimiento en tiempo de ejecución para arquitecturas multiagente.
 
-\begin{table}[h]\label{tab:ver-versions}
-        \begin{tabular}{ccll}
-                \toprule
-                Version & Iteración & Lista de Cambios & Fecha  \\
-                \midrule
-                01      & 00        & Version inicial. & \today \\
-                \bottomrule
-        \end{tabular}
-        \caption{Versiones del documento}
-\end{table}
+Esto incluye las necesidades detectadas, un listado de requisitos,
+la descripción del proyecto y una arquitectura preliminar.
+\end{abstract}
 
+\makerevisions
 \tableofcontents
-
 \newpage
-%\twocolumn
 
 \section{Introducción}\label{sec:intro}
 
