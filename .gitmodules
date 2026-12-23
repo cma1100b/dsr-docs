@@ -1,0 +1,3 @@
+[submodule "config/cxdocpkg"]
+	path = config/cxdocpkg
+	url = git@github.com:cma1100b/cxdocpkg.git
