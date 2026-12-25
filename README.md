@@ -24,12 +24,15 @@ Contiene los archivos fuente de la documentación del proyecto.
 
 ### Licenciado
 
-El contenido de este repositorio, tanto su fuente como los archivos generados
-a partir de estos son propiedad de Carlos Madrid Espinosa, bajo los términos
-detallados en el documento de [licencia](LICENSE.txt).
+Copyright (c) 2026 Carlos Madrid Espinosa
 
-```text
-Copyright (c) 2026 Carlos Madrid
+El contenido de este repositorio y el de los archivos generados a partir de este
+son propiedad de Carlos Madrid Espinosa. Su uso, modificación, distribución y
+garantías quedan bajo los términos de la licencia Creative Commons
+Attribution-ShareAlike 4.0 International License.
 
-Bajo CC BY-SA 4.0
-```
+El texto completo de esta licencia puede encontrarse en el archivo
+[LICENSE.txt](LICENSE.txt).
+
+Si no se ha incluido una copia del texto completo de la licencia, puede
+encontrarse en: <https://creativecommons.org/licenses/by-sa/4.0/>.
