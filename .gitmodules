@@ -1,3 +1,6 @@
 [submodule "config/cxdocpkg"]
 	path = config/cxdocpkg
 	url = git@github.com:cma1100b/cxdocpkg.git
+[submodule "config/bib"]
+	path = config/bib
+	url = git@github.com:cma1100b/bib.git
