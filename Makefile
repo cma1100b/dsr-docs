@@ -25,6 +25,7 @@ OBJD       = build
 # Base Rules
 
 .PHONY: all clean image
+.DELETE_ON_ERROR:
 
 all:
 
@@ -55,6 +56,8 @@ run: image
 	  make CCINDOCK=0 $(filter -j%,$(MAKEFLAGS)) $(GOALS)
 
 else
+
+# This can run inside the container or not
 
 # Configs
 
